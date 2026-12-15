@@ -4,7 +4,8 @@ I am learning Python using Google colab and uploading my daily practice to GitHu
 ## Daily progress
 **Day 1 : ** Python Basics - Print, input, variables, Data types
 **Day 2 : ** Variables, Data Types, Print, Type and Arithmetic Operators
-**Day 3 : ** Comparison Operators- Upcoming
+**Day 3 : ** Comparison Operators, Logical Operators and Conditional Statements(if, if-else, if-elif-else)
+**Day 4 : ** Practice and Mini Project - Arithmetic Operations and Interactive Calculator Using Python.
 ## My Goal
 To become a Generative AI / LLM Engineer.
 ## Tools Used
