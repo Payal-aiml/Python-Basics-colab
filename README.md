@@ -10,6 +10,8 @@ Data Types, Print, Type and Arithmetic Operators
 Logical Operators and Conditional Statements(if, if-else, if-elif-else)
 **Day 4 : ** Practice and
 Mini Project - Arithmetic Operations and Interactive Calculator Using Python.
+**Day 5 : ** Loops in Python
+(for loop, while loop, range(), break, continue) and Multiplication Tables.
 ## My Goal
 To become a Generative AI / LLM Engineer.
 ## Tools Used
