@@ -13,6 +13,7 @@ Mini Project - Arithmetic Operations and Interactive Calculator Using Python.
 **Day 5 : ** Loops in Python
 (for loop, while loop, range(), break, continue) and Multiplication Tables.
 ** Day 6 : Functions in python - Creating Functions, parameters, Arguments, Return Statement, Default Parameters, Square and cube functions, Arithemetic Functions
+** Day 7 : Functions Practice, Default Parameters, Return Statements, Even - Odd Function, Calculator Mini Project, Local and Global Variables.
 ## My Goal
 To become a Generative AI / LLM Engineer.
 ## Tools Used
